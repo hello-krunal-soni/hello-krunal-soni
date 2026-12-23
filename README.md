@@ -18,7 +18,7 @@ Engineering student from **Surat, Gujarat, India**, working toward becoming a **
 
 ### Featured Open-Source Project
 
-#### [Regain](https://github.com/adityasonar0x-ship-it/regain)
+#### [Regain](https://github.com/hello-krunal-soni/Regain)
 An ultra-lightweight, **100% offline** 40/5 Pomodoro aura clock paired with a hidden **3D Jungle** that grows one healthy tree per completed focus session.
 
 - **Cross-platform:** Windows, macOS, Linux (`.deb` & `.tar.gz`), and Universal Web (`220 KB–412 KB`)
@@ -26,7 +26,7 @@ An ultra-lightweight, **100% offline** 40/5 Pomodoro aura clock paired with a hi
 - **10 themes:** True OLED Black (`1`) through Pure White (`0`), plus 8 soft aura palettes
 - **License:** Split License — **MIT** (source code) · **Proprietary** (brand & icons)
 
-[Download Latest Release (v1.0.0)](https://github.com/adityasonar0x-ship-it/regain/releases/tag/v1.0.0) · [User Manual PDF](https://github.com/adityasonar0x-ship-it/regain/releases/download/v1.0.0/Regain_User_Manual.pdf)
+[Download Latest Release (v1.0.0)](https://github.com/hello-krunal-soni/Regain/releases/tag/v1.0.0) · [User Manual PDF](https://github.com/hello-krunal-soni/Regain/releases/download/v1.0.0/Regain_User_Manual.pdf)
 
 ---
 
