@@ -12,7 +12,7 @@ Engineering student from **Surat, Gujarat, India**, working toward becoming a **
 
 ### Hackathons
 - **Technoism** — Inter-college hackathon
-- **International-Level Hackathon** — Organized at C.K. Pithawala College of Engineering and Technology, Dumas, Surat
+- **MLH (Major League Hacking)** — International-level hackathon organized at C.K. Pithawala College of Engineering and Technology, Dumas, Surat
 
 ---
 
